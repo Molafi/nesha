@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abuwardeh Group — Logo & Connected Instagram Posts</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1A2744;
+    --navy-deep:#111B33;
+    --navy-black:#0A1020;
+    --gold:#C9973F;
+    --gold-light:#E2B96A;
+    --gold-pale:#F5E6C8;
+    --gold-dim:#8A6428;
+    --brown:#6B5A3C;
+    --charcoal:#3A3A3A;
+    --white:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    font-family:'Inter',sans-serif;
+    background:#EEE8DD;
+    color:var(--navy);
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{max-width:1180px;margin:0 auto;padding:0 40px;}
+
+  /* ── HERO / HEADER ── */
+  .masthead{
+    background:var(--navy-deep);
+    padding:64px 40px 56px;
+    text-align:center;
+    position:relative;
+    border-bottom:3px solid var(--gold);
+  }
+  .masthead::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold);}
+  .mast-eyebrow{font-size:10px;letter-spacing:5px;color:var(--gold);opacity:.7;text-transform:uppercase;margin-bottom:10px;}
+  .mast-title{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:500;color:var(--gold-pale);letter-spacing:1px;}
+  .mast-sub{font-size:11px;letter-spacing:3px;color:rgba(201,151,63,.55);text-transform:uppercase;margin-top:8px;}
+
+  /* ── SECTION ── */
+  section{padding:66px 0 28px;}
+  .sec-label{font-size:10px;letter-spacing:4px;color:var(--gold-dim);text-transform:uppercase;margin-bottom:6px;font-weight:600;}
+  .sec-title{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:500;border-bottom:.75px solid var(--gold);padding-bottom:14px;margin-bottom:14px;}
+  .sec-note{font-size:13px;line-height:1.7;color:#5a5142;max-width:640px;margin-bottom:34px;}
+
+  /* ── LOGO GRID ── */
+  .logo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:30px;}
+  .logo-box{border-radius:6px;padding:36px 20px 26px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:260px;}
+  .logo-box .cap{font-size:10px;letter-spacing:3px;margin-top:18px;text-transform:uppercase;}
+  .on-white{background:var(--white);border:.75px solid #E2DBCB;}
+  .on-navy{background:var(--navy);}
+  .on-gold{background:var(--gold);}
+  .on-white .cap{color:#a59;color:#999;}
+  .on-navy .cap{color:rgba(201,151,63,.55);}
+  .on-gold .cap{color:rgba(26,39,68,.55);}
+
+  .row-2{display:grid;grid-template-columns:1fr 1fr;gap:22px;}
+  .horiz-box{display:flex;align-items:center;gap:20px;padding:30px 34px;border-radius:6px;justify-content:center;}
+  .mini-row{display:flex;gap:16px;flex-wrap:wrap;}
+  .icon-chip{width:84px;height:84px;border-radius:6px;display:flex;align-items:center;justify-content:center;}
+
+  /* ── CONNECTED POSTS ── */
+  .strip-seamless{display:flex;border-radius:10px;overflow:hidden;box-shadow:0 18px 50px rgba(17,27,51,.35);max-width:960px;}
+  .strip-seamless svg{display:block;}
+
+  .ig-mock{
+    width:372px;background:#0c0c0c;border-radius:22px;padding:16px 12px 20px;margin-top:8px;
+    box-shadow:0 20px 60px rgba(17,27,51,.4);
+  }
+  .ig-top{display:flex;align-items:center;gap:10px;padding:4px 6px 14px;}
+  .ig-ava{width:40px;height:40px;border-radius:50%;background:var(--navy);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;}
+  .ig-handle{color:#fff;font-size:13px;font-weight:600;}
+  .ig-meta{color:#9a9a9a;font-size:11px;margin-top:1px;}
+  .ig-follow{margin-left:auto;background:#1c6ef2;color:#fff;font-size:12px;font-weight:600;padding:7px 16px;border-radius:8px;}
+  .ig-tabs{display:flex;justify-content:space-around;border-top:1px solid #262626;border-bottom:1px solid #262626;padding:9px 0;margin-bottom:2px;}
+  .ig-tabs span{width:22px;height:2px;background:#666;border-radius:2px;position:relative;}
+  .ig-tabs .act{background:#fff;}
+  .ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;}
+  .ig-grid .tile{aspect-ratio:1;overflow:hidden;position:relative;}
+  .ig-grid .tile svg,.ig-grid .tile .filler{width:100%;height:100%;display:block;}
+  .connected-outline{position:relative;}
+
+  .posts-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px;}
+  .post-card{border-radius:10px;overflow:hidden;box-shadow:0 12px 34px rgba(17,27,51,.25);position:relative;}
+  .post-card svg{display:block;width:100%;}
+  .post-tag{position:absolute;top:10px;left:10px;background:rgba(10,16,32,.72);color:var(--gold);font-size:9px;letter-spacing:2px;padding:5px 9px;border-radius:4px;text-transform:uppercase;backdrop-filter:blur(3px);}
+
+  .callout{background:var(--navy);border-radius:8px;padding:26px 30px;margin-top:34px;color:var(--gold-pale);}
+  .callout h4{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--gold);margin-bottom:10px;}
+  .callout ol{margin:0 0 0 18px;font-size:13px;line-height:1.9;color:#d8d0be;}
+  .callout b{color:var(--gold-light);}
+
+  .foot{background:var(--navy-deep);padding:26px 40px;text-align:center;margin-top:60px;}
+  .foot span{font-size:9px;letter-spacing:2px;color:rgba(201,151,63,.5);text-transform:uppercase;}
+
+  .filler{background:var(--navy);display:flex;align-items:center;justify-content:center;}
+</style>
+</head>
+<body>
+
+<!-- ════════ hidden master panorama (single source, sliced by viewBox) ════════ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E1830"/>
+      <stop offset="0.5" stop-color="#16233E"/>
+      <stop offset="1" stop-color="#0A1020"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.85" r="0.6">
+      <stop offset="0" stop-color="#C9973F" stop-opacity="0.28"/>
+      <stop offset="0.5" stop-color="#C9973F" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#C9973F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="heroGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E2B96A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#E2B96A" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- ============ THE FULL SCENE (0..1080 x 0..360) ============ -->
+    <g id="scene">
+      <rect x="0" y="0" width="1080" height="360" fill="url(#sky)"/>
+      <ellipse cx="540" cy="330" rx="430" ry="210" fill="url(#glow)"/>
+
+      <!-- stars -->
+      <g fill="#F5E6C8">
+        <circle cx="60" cy="40" r="1.1" opacity=".5"/>
+        <circle cx="130" cy="70" r="0.9" opacity=".35"/>
+        <circle cx="210" cy="34" r="1.3" opacity=".55"/>
+        <circle cx="300" cy="60" r="0.8" opacity=".3"/>
+        <circle cx="360" cy="30" r="1.1" opacity=".45"/>
+        <circle cx="120" cy="120" r="0.8" opacity=".3"/>
+        <circle cx="250" cy="100" r="1" opacity=".4"/>
+      </g>
+      <g fill="#C9973F">
+        <circle cx="430" cy="46" r="1.2" opacity=".5"/>
+        <circle cx="500" cy="70" r="0.9" opacity=".4"/>
+        <circle cx="620" cy="40" r="1.3" opacity=".55"/>
+        <circle cx="700" cy="66" r="0.9" opacity=".4"/>
+        <circle cx="770" cy="34" r="1.1" opacity=".5"/>
+        <circle cx="860" cy="58" r="1" opacity=".4"/>
+        <circle cx="940" cy="38" r="1.3" opacity=".55"/>
+        <circle cx="1010" cy="64" r="0.9" opacity=".4"/>
+        <circle cx="580" cy="96" r="0.8" opacity=".3"/>
+        <circle cx="820" cy="104" r="0.9" opacity=".35"/>
+        <circle cx="990" cy="112" r="0.8" opacity=".3"/>
+      </g>
+
+      <!-- far skyline silhouette -->
+      <g fill="#182C4F">
+        <rect x="0"   y="238" width="70" height="122"/>
+        <rect x="72"  y="216" width="56" height="144"/>
+        <rect x="150" y="248" width="80" height="112"/>
+        <rect x="236" y="206" width="52" height="154"/>
+        <rect x="292" y="230" width="72" height="130"/>
+        <rect x="368" y="222" width="60" height="138"/>
+        <rect x="432" y="244" width="70" height="116"/>
+        <rect x="628" y="214" width="66" height="146"/>
+        <rect x="700" y="234" width="54" height="126"/>
+        <rect x="760" y="220" width="80" height="140"/>
+        <rect x="846" y="238" width="58" height="122"/>
+        <rect x="908" y="210" width="74" height="150"/>
+        <rect x="986" y="230" width="94" height="130"/>
+      </g>
+
+      <!-- mid buildings + lit windows -->
+      <g>
+        <!-- left cluster -->
+        <rect x="24"  y="262" width="46" height="98" fill="#0F1E39"/>
+        <rect x="112" y="250" width="42" height="110" fill="#0F1E39"/>
+        <rect x="196" y="268" width="56" height="92" fill="#101F3B"/>
+        <rect x="300" y="256" width="46" height="104" fill="#0F1E39"/>
+        <rect x="392" y="272" width="60" height="88" fill="#101F3B"/>
+        <!-- right cluster -->
+        <rect x="636" y="258" width="52" height="102" fill="#0F1E39"/>
+        <rect x="726" y="270" width="46" height="90" fill="#101F3B"/>
+        <rect x="816" y="252" width="56" height="108" fill="#0F1E39"/>
+        <rect x="912" y="268" width="48" height="92" fill="#101F3B"/>
+        <rect x="1000" y="258" width="56" height="102" fill="#0F1E39"/>
+        <!-- hero flankers -->
+        <rect x="452" y="248" width="40" height="112" fill="#12213D"/>
+        <rect x="590" y="248" width="42" height="112" fill="#12213D"/>
+      </g>
+      <!-- lit window dots -->
+      <g fill="#C9973F">
+        <rect x="32"  y="270" width="5" height="7" opacity=".5"/><rect x="44" y="270" width="5" height="7" opacity=".3"/><rect x="56" y="270" width="5" height="7" opacity=".45"/>
+        <rect x="32"  y="286" width="5" height="7" opacity=".3"/><rect x="44" y="286" width="5" height="7" opacity=".5"/><rect x="56" y="286" width="5" height="7" opacity=".25"/>
+        <rect x="120" y="258" width="5" height="7" opacity=".45"/><rect x="132" y="258" width="5" height="7" opacity=".3"/>
+        <rect x="120" y="274" width="5" height="7" opacity=".3"/><rect x="132" y="274" width="5" height="7" opacity=".5"/>
+        <rect x="120" y="290" width="5" height="7" opacity=".25"/><rect x="132" y="290" width="5" height="7" opacity=".4"/>
+        <rect x="206" y="276" width="5" height="7" opacity=".4"/><rect x="220" y="276" width="5" height="7" opacity=".55"/><rect x="234" y="276" width="5" height="7" opacity=".3"/>
+        <rect x="206" y="292" width="5" height="7" opacity=".3"/><rect x="220" y="292" width="5" height="7" opacity=".4"/><rect x="234" y="292" width="5" height="7" opacity=".25"/>
+        <rect x="308" y="264" width="5" height="7" opacity=".5"/><rect x="320" y="264" width="5" height="7" opacity=".3"/>
+        <rect x="308" y="280" width="5" height="7" opacity=".3"/><rect x="320" y="280" width="5" height="7" opacity=".5"/>
+        <rect x="644" y="266" width="5" height="7" opacity=".45"/><rect x="656" y="266" width="5" height="7" opacity=".3"/><rect x="668" y="266" width="5" height="7" opacity=".5"/>
+        <rect x="644" y="282" width="5" height="7" opacity=".3"/><rect x="656" y="282" width="5" height="7" opacity=".45"/><rect x="668" y="282" width="5" height="7" opacity=".25"/>
+        <rect x="824" y="260" width="5" height="7" opacity=".5"/><rect x="836" y="260" width="5" height="7" opacity=".3"/><rect x="848" y="260" width="5" height="7" opacity=".45"/>
+        <rect x="824" y="276" width="5" height="7" opacity=".3"/><rect x="836" y="276" width="5" height="7" opacity=".5"/><rect x="848" y="276" width="5" height="7" opacity=".25"/>
+        <rect x="824" y="292" width="5" height="7" opacity=".4"/><rect x="836" y="292" width="5" height="7" opacity=".3"/><rect x="848" y="292" width="5" height="7" opacity=".45"/>
+        <rect x="1008" y="266" width="5" height="7" opacity=".45"/><rect x="1020" y="266" width="5" height="7" opacity=".3"/><rect x="1032" y="266" width="5" height="7" opacity=".5"/>
+        <rect x="1008" y="282" width="5" height="7" opacity=".3"/><rect x="1020" y="282" width="5" height="7" opacity=".45"/><rect x="1032" y="282" width="5" height="7" opacity=".25"/>
+      </g>
+
+      <!-- HERO TOWER (echoes the brand logo) -->
+      <ellipse cx="540" cy="215" rx="120" ry="150" fill="url(#heroGlow)"/>
+      <!-- roof -->
+      <polygon points="516,96 564,96 568,120 512,120" fill="#8A6428"/>
+      <!-- outer gold body -->
+      <polygon points="514,120 566,120 590,300 490,300" fill="#C9973F"/>
+      <!-- inner lit interior -->
+      <polygon points="528,136 552,136 576,300 504,300" fill="#0F1D38"/>
+      <!-- base sill + feet -->
+      <rect x="486" y="296" width="108" height="7" rx="2" fill="#C9973F"/>
+      <rect x="484" y="294" width="16" height="11" rx="1" fill="#C9973F"/>
+      <rect x="580" y="294" width="16" height="11" rx="1" fill="#C9973F"/>
+      <!-- lit windows -->
+      <g fill="#E2B96A">
+        <rect x="525" y="156" width="8"  height="16" rx="1" opacity=".85"/><rect x="547" y="156" width="8"  height="16" rx="1" opacity=".7"/>
+        <rect x="522" y="184" width="10" height="16" rx="1" opacity=".75"/><rect x="548" y="184" width="10" height="16" rx="1" opacity=".85"/>
+        <rect x="518" y="212" width="12" height="16" rx="1" opacity=".8"/><rect x="550" y="212" width="12" height="16" rx="1" opacity=".65"/>
+        <rect x="514" y="240" width="14" height="16" rx="1" opacity=".7"/><rect x="552" y="240" width="14" height="16" rx="1" opacity=".8"/>
+        <rect x="510" y="268" width="16" height="16" rx="1" opacity=".6"/><rect x="554" y="268" width="16" height="16" rx="1" opacity=".7"/>
+      </g>
+
+      <!-- foreground ground band -->
+      <rect x="0" y="300" width="1080" height="60" fill="#0A1020"/>
+      <rect x="0" y="300" width="1080" height="1.5" fill="#C9973F" opacity=".45"/>
+
+      <!-- top & bottom brand hairlines -->
+      <rect x="0" y="0"     width="1080" height="2.5" fill="#C9973F" opacity=".55"/>
+      <rect x="0" y="357.5" width="1080" height="2.5" fill="#C9973F" opacity=".55"/>
+
+      <!-- ===== distributed text ===== -->
+      <!-- post 1 -->
+      <text x="180" y="336" font-family="'Cormorant Garamond',serif" font-size="19" font-style="italic" fill="#F5E6C8" text-anchor="middle" letter-spacing="0.5">Built on trust,</text>
+      <!-- post 2 (brand) -->
+      <text x="540" y="332" font-family="'Cormorant Garamond',serif" font-size="17" font-weight="600" fill="#C9973F" text-anchor="middle" letter-spacing="6">ABUWARDEH GROUP</text>
+      <text x="540" y="348" font-family="'Inter',sans-serif" font-size="8" fill="#C9973F" text-anchor="middle" letter-spacing="6" opacity=".65">REAL ESTATE</text>
+      <!-- post 3 -->
+      <text x="900" y="332" font-family="'Cormorant Garamond',serif" font-size="19" font-style="italic" fill="#F5E6C8" text-anchor="middle" letter-spacing="0.5">guided by expertise.</text>
+      <text x="900" y="348" font-family="'Inter',sans-serif" font-size="8" fill="#C9973F" text-anchor="middle" letter-spacing="5" opacity=".6">AMMAN · JORDAN</text>
+    </g>
+  </defs>
+</svg>
+
+<!-- ════════ MASTHEAD ════════ -->
+<div class="masthead">
+  <div class="mast-eyebrow">Abuwardeh Group · Real Estate</div>
+  <div class="mast-title">Refined Logo &amp; Connected Instagram Posts</div>
+  <div class="mast-sub">Navy &amp; Gold · Amman, Jordan</div>
+</div>
+
+<div class="page">
+
+  <!-- ════════ SECTION 1 — LOGO ════════ -->
+  <section>
+    <div class="sec-label">01 — The Mark</div>
+    <div class="sec-title">Corrected Logo</div>
+    <div class="sec-note">Rebuilt to match your real logo: the trapezoidal watchtower with a capped roof, a golden framed body, an arched interior and the 2×2 windows (warm top row, charcoal bottom row). Shown across the three approved backgrounds.</div>
+
+    <div class="logo-grid">
+      <!-- ON WHITE -->
+      <div class="logo-box on-white">
+        <svg width="150" height="190" viewBox="0 0 240 300" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="96,22 144,22 148,52 92,52" fill="#6B5A3C"/>
+          <polygon points="94,52 146,52 170,208 70,208" fill="#C9973F"/>
+          <polygon points="106,68 134,68 154,194 86,194" fill="#FFFFFF"/>
+          <rect x="64" y="204" width="112" height="8" rx="2" fill="#C9973F"/>
+          <rect x="62" y="202" width="16" height="12" rx="1" fill="#C9973F"/>
+          <rect x="162" y="202" width="16" height="12" rx="1" fill="#C9973F"/>
+          <rect x="103" y="120" width="13" height="18" rx="1.5" fill="#6B5A3C"/>
+          <rect x="124" y="120" width="13" height="18" rx="1.5" fill="#6B5A3C"/>
+          <rect x="102" y="150" width="14" height="20" rx="1.5" fill="#3A3A3A"/>
+          <rect x="124" y="150" width="14" height="20" rx="1.5" fill="#3A3A3A"/>
+          <text x="120" y="248" font-family="'Cormorant Garamond',Georgia,serif" font-size="24" font-weight="700" fill="#1A2744" text-anchor="middle" letter-spacing="4">ABUWARDEH</text>
+          <line x1="44" y1="260" x2="196" y2="260" stroke="#C9973F" stroke-width="0.8"/>
+          <text x="120" y="277" font-family="'Cormorant Garamond',Georgia,serif" font-size="11" fill="#C9973F" text-anchor="middle" letter-spacing="9">GROUP</text>
+          <text x="120" y="291" font-family="'Inter',sans-serif" font-size="7" fill="#8A6428" text-anchor="middle" letter-spacing="4">REAL ESTATE</text>
+        </svg>
+        <div class="cap">Primary — Light</div>
+      </div>
+
+      <!-- ON NAVY -->
+      <div class="logo-box on-navy">
+        <svg width="150" height="190" viewBox="0 0 240 300" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="96,22 144,22 148,52 92,52" fill="#8A6428"/>
+          <polygon points="94,52 146,52 170,208 70,208" fill="#C9973F"/>
+          <polygon points="106,68 134,68 154,194 86,194" fill="#1A2744"/>
+          <rect x="64" y="204" width="112" height="8" rx="2" fill="#C9973F"/>
+          <rect x="62" y="202" width="16" height="12" rx="1" fill="#C9973F"/>
+          <rect x="162" y="202" width="16" height="12" rx="1" fill="#C9973F"/>
+          <rect x="103" y="120" width="13" height="18" rx="1.5" fill="#C9973F" opacity=".55"/>
+          <rect x="124" y="120" width="13" height="18" rx="1.5" fill="#C9973F" opacity=".55"/>
+          <rect x="102" y="150" width="14" height="20" rx="1.5" fill="#E2B96A" opacity=".35"/>
+          <rect x="124" y="150" width="14" height="20" rx="1.5" fill="#E2B96A" opacity=".35"/>
+          <text x="120" y="248" font-family="'Cormorant Garamond',Georgia,serif" font-size="24" font-weight="700" fill="#C9973F" text-anchor="middle" letter-spacing="4">ABUWARDEH</text>
+          <line x1="44" y1="260" x2="196" y2="260" stroke="#C9973F" stroke-width="0.8" opacity=".6"/>
+          <text x="120" y="277" font-family="'Cormorant Garamond',Georgia,serif" font-size="11" fill="#C9973F" text-anchor="middle" letter-spacing="9" opacity=".85">GROUP</text>
+          <text x="120" y="291" font-family="'Inter',sans-serif" font-size="7" fill="#C9973F" text-anchor="middle" letter-spacing="4" opacity=".5">REAL ESTATE</text>
+        </svg>
+        <div class="cap">Primary — Dark</div>
+      </div>
+
+      <!-- ON GOLD -->
+      <div class="logo-box on-gold">
+        <svg width="150" height="190" viewBox="0 0 240 300" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="96,22 144,22 148,52 92,52" fill="#1A2744"/>
+          <polygon points="94,52 146,52 170,208 70,208" fill="#1A2744"/>
+          <polygon points="106,68 134,68 154,194 86,194" fill="#C9973F"/>
+          <rect x="64" y="204" width="112" height="8" rx="2" fill="#1A2744"/>
+          <rect x="62" y="202" width="16" height="12" rx="1" fill="#1A2744"/>
+          <rect x="162" y="202" width="16" height="12" rx="1" fill="#1A2744"/>
+          <rect x="103" y="120" width="13" height="18" rx="1.5" fill="#1A2744" opacity=".8"/>
+          <rect x="124" y="120" width="13" height="18" rx="1.5" fill="#1A2744" opacity=".8"/>
+          <rect x="102" y="150" width="14" height="20" rx="1.5" fill="#1A2744"/>
+          <rect x="124" y="150" width="14" height="20" rx="1.5" fill="#1A2744"/>
+          <text x="120" y="248" font-family="'Cormorant Garamond',Georgia,serif" font-size="24" font-weight="700" fill="#1A2744" text-anchor="middle" letter-spacing="4">ABUWARDEH</text>
+          <line x1="44" y1="260" x2="196" y2="260" stroke="#1A2744" stroke-width="0.8" opacity=".5"/>
+          <text x="120" y="277" font-family="'Cormorant Garamond',Georgia,serif" font-size="11" fill="#1A2744" text-anchor="middle" letter-spacing="9" opacity=".85">GROUP</text>
+          <text x="120" y="291" font-family="'Inter',sans-serif" font-size="7" fill="#1A2744" text-anchor="middle" letter-spacing="4" opacity=".6">REAL ESTATE</text>
+        </svg>
+        <div class="cap">Reversed — Gold</div>
+      </div>
+    </div>
+
+    <!-- Horizontal + icon -->
+    <div class="row-2">
+      <div class="horiz-box on-navy">
+        <svg width="60" height="76" viewBox="60 14 120 200" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="96,22 144,22 148,52 92,52" fill="#8A6428"/>
+          <polygon points="94,52 146,52 170,208 70,208" fill="#C9973F"/>
+          <polygon points="106,68 134,68 154,194 86,194" fill="#1A2744"/>
+          <rect x="64" y="204" width="112" height="8" rx="2" fill="#C9973F"/>
+          <rect x="62" y="202" width="16" height="12" rx="1" fill="#C9973F"/>
+          <rect x="162" y="202" width="16" height="12" rx="1" fill="#C9973F"/>
+          <rect x="103" y="120" width="13" height="18" rx="1.5" fill="#C9973F" opacity=".55"/>
+          <rect x="124" y="120" width="13" height="18" rx="1.5" fill="#C9973F" opacity=".55"/>
+        </svg>
+        <div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--gold);letter-spacing:4px;">ABUWARDEH</div>
+          <div style="font-size:9px;letter-spacing:6px;color:rgba(201,151,63,.7);margin-top:3px;">GROUP&nbsp;&nbsp;·&nbsp;&nbsp;REAL ESTATE</div>
+        </div>
+      </div>
+      <div class="horiz-box on-white" style="background:#fff;border:.75px solid #E2DBCB;">
+        <svg width="60" height="76" viewBox="60 14 120 200" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="96,22 144,22 148,52 92,52" fill="#6B5A3C"/>
+          <polygon points="94,52 146,52 170,208 70,208" fill="#C9973F"/>
+          <polygon points="106,68 134,68 154,194 86,194" fill="#FFFFFF"/>
+          <rect x="64" y="204" width="112" height="8" rx="2" fill="#C9973F"/>
+          <rect x="62" y="202" width="16" height="12" rx="1" fill="#C9973F"/>
+          <rect x="162" y="202" width="16" height="12" rx="1" fill="#C9973F"/>
+          <rect x="103" y="120" width="13" height="18" rx="1.5" fill="#6B5A3C"/>
+          <rect x="124" y="120" width="13" height="18" rx="1.5" fill="#6B5A3C"/>
+        </svg>
+        <div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:var(--navy);letter-spacing:4px;">ABUWARDEH</div>
+          <div style="font-size:9px;letter-spacing:6px;color:var(--gold-dim);margin-top:3px;">GROUP&nbsp;&nbsp;·&nbsp;&nbsp;REAL ESTATE</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin:26px 0 8px;font-size:10px;letter-spacing:3px;color:#888;text-transform:uppercase;font-weight:600;">Icon / Monogram</div>
+    <div class="mini-row">
+      <div class="icon-chip" style="background:var(--navy);">
+        <svg width="46" height="58" viewBox="60 14 120 206" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="96,22 144,22 148,52 92,52" fill="#8A6428"/>
+          <polygon points="94,52 146,52 170,208 70,208" fill="#C9973F"/>
+          <polygon points="106,68 134,68 154,194 86,194" fill="#1A2744"/>
+          <rect x="64" y="204" width="112" height="8" rx="2" fill="#C9973F"/>
+          <rect x="62" y="202" width="16" height="12" rx="1" fill="#C9973F"/><rect x="162" y="202" width="16" height="12" rx="1" fill="#C9973F"/>
+          <rect x="103" y="120" width="13" height="18" rx="1.5" fill="#C9973F" opacity=".55"/><rect x="124" y="120" width="13" height="18" rx="1.5" fill="#C9973F" opacity=".55"/>
+        </svg>
+      </div>
+      <div class="icon-chip" style="background:#fff;border:.75px solid #E2DBCB;">
+        <svg width="46" height="58" viewBox="60 14 120 206" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="96,22 144,22 148,52 92,52" fill="#6B5A3C"/>
+          <polygon points="94,52 146,52 170,208 70,208" fill="#C9973F"/>
+          <polygon points="106,68 134,68 154,194 86,194" fill="#FFFFFF"/>
+          <rect x="64" y="204" width="112" height="8" rx="2" fill="#C9973F"/>
+          <rect x="62" y="202" width="16" height="12" rx="1" fill="#C9973F"/><rect x="162" y="202" width="16" height="12" rx="1" fill="#C9973F"/>
+          <rect x="103" y="120" width="13" height="18" rx="1.5" fill="#6B5A3C"/><rect x="124" y="120" width="13" height="18" rx="1.5" fill="#6B5A3C"/>
+        </svg>
+      </div>
+      <div class="icon-chip" style="background:var(--gold);">
+        <svg width="46" height="58" viewBox="60 14 120 206" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="96,22 144,22 148,52 92,52" fill="#1A2744"/>
+          <polygon points="94,52 146,52 170,208 70,208" fill="#1A2744"/>
+          <polygon points="106,68 134,68 154,194 86,194" fill="#C9973F"/>
+          <rect x="64" y="204" width="112" height="8" rx="2" fill="#1A2744"/>
+          <rect x="62" y="202" width="16" height="12" rx="1" fill="#1A2744"/><rect x="162" y="202" width="16" height="12" rx="1" fill="#1A2744"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════ SECTION 2 — CONNECTED POSTS ════════ -->
+  <section>
+    <div class="sec-label">02 — Grid Campaign</div>
+    <div class="sec-title">Three Connected Posts</div>
+    <div class="sec-note">One continuous Amman night-skyline scene split into three squares. Posted in the right order they lock together into a single panorama across your profile grid — the hero tower and wordmark sit dead-center, with the tagline flowing left-to-right across all three.</div>
+
+    <div style="font-size:10px;letter-spacing:3px;color:#888;text-transform:uppercase;font-weight:600;margin-bottom:12px;">Seamless — how the row reads together</div>
+    <div class="strip-seamless">
+      <svg viewBox="0 0 360 360" width="320" height="320" xmlns="http://www.w3.org/2000/svg"><use href="#scene"/></svg>
+      <svg viewBox="360 0 360 360" width="320" height="320" xmlns="http://www.w3.org/2000/svg"><use href="#scene"/></svg>
+      <svg viewBox="720 0 360 360" width="320" height="320" xmlns="http://www.w3.org/2000/svg"><use href="#scene"/></svg>
+    </div>
+  </section>
+
+  <!-- profile mock -->
+  <section style="padding-top:34px;">
+    <div style="font-size:10px;letter-spacing:3px;color:#888;text-transform:uppercase;font-weight:600;margin-bottom:14px;">In-feed preview — the connected row inside a profile grid</div>
+    <div class="ig-mock">
+      <div class="ig-top">
+        <div class="ig-ava">
+          <svg width="20" height="24" viewBox="60 14 120 206" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="94,52 146,52 170,208 70,208" fill="#C9973F"/>
+            <polygon points="106,68 134,68 154,194 86,194" fill="#1A2744"/>
+            <rect x="64" y="204" width="112" height="8" rx="2" fill="#C9973F"/>
+          </svg>
+        </div>
+        <div>
+          <div class="ig-handle">abuwardeh.group</div>
+          <div class="ig-meta">Real Estate · Amman, Jordan</div>
+        </div>
+        <div class="ig-follow">Follow</div>
+      </div>
+      <div class="ig-tabs"><span class="act"></span><span></span><span></span><span></span></div>
+      <div class="ig-grid">
+        <!-- row 1 fillers -->
+        <div class="tile"><div class="filler"><svg width="34" height="42" viewBox="60 14 120 206"><polygon points="94,52 146,52 170,208 70,208" fill="#C9973F"/><polygon points="106,68 134,68 154,194 86,194" fill="#1A2744"/><rect x="64" y="204" width="112" height="8" rx="2" fill="#C9973F"/></svg></div></div>
+        <div class="tile"><div class="filler" style="background:var(--navy-deep);"><span style="font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);font-size:15px;text-align:center;line-height:1.3;">Your property,<br>our commitment.</span></div></div>
+        <div class="tile"><div class="filler" style="background:var(--gold);"><svg width="34" height="42" viewBox="60 14 120 206"><polygon points="94,52 146,52 170,208 70,208" fill="#1A2744"/><polygon points="106,68 134,68 154,194 86,194" fill="#C9973F"/><rect x="64" y="204" width="112" height="8" rx="2" fill="#1A2744"/></svg></div></div>
+        <!-- row 2 = the connected panorama -->
+        <div class="tile"><svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg"><use href="#scene"/></svg></div>
+        <div class="tile"><svg viewBox="360 0 360 360" xmlns="http://www.w3.org/2000/svg"><use href="#scene"/></svg></div>
+        <div class="tile"><svg viewBox="720 0 360 360" xmlns="http://www.w3.org/2000/svg"><use href="#scene"/></svg></div>
+        <!-- row 3 fillers -->
+        <div class="tile"><div class="filler" style="background:var(--navy);"><span style="font-family:'Cormorant Garamond',serif;color:var(--gold-pale);font-size:14px;text-align:center;line-height:1.35;">Invest with<br><em style="color:var(--gold);">confidence.</em></span></div></div>
+        <div class="tile"><div class="filler" style="background:var(--navy-deep);"><svg width="34" height="42" viewBox="60 14 120 206"><polygon points="94,52 146,52 170,208 70,208" fill="#C9973F"/><polygon points="106,68 134,68 154,194 86,194" fill="#111B33"/><rect x="64" y="204" width="112" height="8" rx="2" fill="#C9973F"/></svg></div></div>
+        <div class="tile"><div class="filler" style="background:var(--gold);"><span style="font-family:'Inter',sans-serif;color:var(--navy);font-size:10px;letter-spacing:3px;text-align:center;">AMMAN<br>JORDAN</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- individual posts -->
+  <section style="padding-top:40px;">
+    <div style="font-size:10px;letter-spacing:3px;color:#888;text-transform:uppercase;font-weight:600;margin-bottom:14px;">The three posts individually (upload these three files)</div>
+    <div class="posts-3">
+      <div class="post-card"><div class="post-tag">Post 1 · Left</div><svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg"><use href="#scene"/></svg></div>
+      <div class="post-card"><div class="post-tag">Post 2 · Center</div><svg viewBox="360 0 360 360" xmlns="http://www.w3.org/2000/svg"><use href="#scene"/></svg></div>
+      <div class="post-card"><div class="post-tag">Post 3 · Right</div><svg viewBox="720 0 360 360" xmlns="http://www.w3.org/2000/svg"><use href="#scene"/></svg></div>
+    </div>
+
+    <div class="callout">
+      <h4>How to keep them connected on Instagram</h4>
+      <ol>
+        <li>Instagram fills the grid newest-first, left→right. To make the row read correctly, upload in reverse: <b>Post 3 (Right) first, then Post 2 (Center), then Post 1 (Left)</b>.</li>
+        <li>Post all three back-to-back so no other post lands between them and breaks the row.</li>
+        <li>Export each square at <b>1080 × 1080 px</b> (this scene is 3240 × 1080 sliced into thirds) so edges align pixel-perfect.</li>
+        <li>Keep future single posts in multiples of 3 if you want the panorama to stay on its own row as the feed grows.</li>
+      </ol>
+    </div>
+  </section>
+</div>
+
+<div class="foot"><span>Abuwardeh Group · Visual Identity · Amman, Jordan · 2026</span></div>
+
+</body>
+</html>
